@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milette Gillow - 52 builds in 52 weeks</title>
+<meta name="description" content="I built something new every week for a year. Here's all of it.">
+<meta property="og:title" content="I built something new every week for a year">
+<meta property="og:description" content="52 weeks, 52 builds. Here's all of it.">
+<meta property="og:image" content="https://builds.milettegillow.com/images/og.jpg">
+<meta property="og:url" content="https://builds.milettegillow.com">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Sections">
+    <a class="name" href="#top">Milette Gillow</a>
+    <span class="links"><a href="#favourites">Favourites</a><a href="#numbers">Numbers</a><a href="#all">All 52</a><a href="#learned">What I learned</a></span>
+  </nav>
+  <h1 id="top">I built something new <br>every week for a year</h1>
+</header>
+<main>
+  <section id="favourites" aria-label="Favourites"><div class="grid favourites"></div></section>
+
+  <section id="numbers" aria-label="Numbers">
+    <div class="stats">
+      <div><b data-stat="total"></b><span>hours in total</span></div>
+      <div><b data-stat="average"></b><span>hours in an average week</span></div>
+      <div><b data-stat="long"></b><span>builds took more than 20 hours</span></div>
+      <div><b data-stat="ontime"></b><span>shipped on time</span></div>
+    </div>
+    <div class="chart">
+      <span class="stamp big" aria-hidden="true">LATE</span>
+      <div class="bars" role="img" aria-label="Hours spent on each build, week by week"></div>
+      <div class="months" aria-hidden="true"><span>January</span><span>April</span><span>July</span><span>October</span><span>December</span></div>
+    </div>
+  </section>
+
+  <section id="all">
+    <div class="top">
+      <h2>All 52</h2>
+      <div class="sort" role="group" aria-label="Sort"></div>
+    </div>
+    <div class="grid every"></div>
+  </section>
+
+  <section id="learned">
+    <h2>What I learned</h2>
+    <div class="lessons">
+      <p>Everything takes AT LEAST 3x longer than you think it will.</p>
+      <p>You can’t outsource thinking.</p>
+      <p>I’d rather spend 7.5 hours not finishing something that inspires me than 1 hour on something that doesn’t.</p>
+      <p>Spending an hour clarifying everything before a single prompt works SO much better in the long run.</p>
+      <p>I can just DO them, and they genuinely make my life better.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="https://milettegillow.com">The workshop</a>
+  <a href="https://www.linkedin.com/in/milettegillow/">LinkedIn</a>
+  <a href="https://github.com/milettegillow">GitHub</a>
+</footer>
+<dialog id="viewer" aria-label="Photo"><button type="button" aria-label="Close"><img alt=""></button></dialog>
+<script src="builds.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
