@@ -162,11 +162,12 @@ addEventListener('keydown', (e) => {
 /* ---------- Numbers ---------- */
 
 const timed = BUILDS.filter((b) => b.hours != null);
-const total = timed.reduce((sum, b) => sum + b.hours, 0);
+const counted = timed.filter((b) => !b.overlaps);
+const total = counted.reduce((sum, b) => sum + b.hours, 0);
 const longest = Math.max(...timed.map((b) => b.hours));
 const stats = {
   total: Math.round(total),
-  average: Math.round(total / timed.length),
+  average: Math.round(total / counted.length),
   long: timed.filter((b) => b.hours > 20).length,
   ontime: Math.round((100 * BUILDS.filter((b) => !b.late).length) / BUILDS.length) + '%',
 };
